@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metodologia da Prática Docente - Questões para Concurso</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #2980b9;
+            margin-top: 40px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #ddd;
+        }
+        .question {
+            margin-bottom: 25px;
+            padding: 18px;
+            background-color: #f9f9f9;
+            border-left: 5px solid #3498db;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+        .question:hover {
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+        .question-number {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 1.1em;
+        }
+        .topic {
+            font-size: 0.85em;
+            color: #7f8c8d;
+            margin-top: 5px;
+            font-style: italic;
+        }
+        .answer {
+            margin-top: 12px;
+            padding: 12px;
+            background-color: #e8f4fc;
+            border-radius: 5px;
+            border-left: 3px solid #2980b9;
+            display: none;
+        }
+        .show-answer {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            font-size: 0.9em;
+            transition: background-color 0.3s;
+        }
+        .show-answer:hover {
+            background-color: #2980b9;
+        }
+        .toggle-all {
+            display: block;
+            margin: 20px auto;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        .toggle-all:hover {
+            background-color: #1a252f;
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #7f8c8d;
+            font-size: 0.9em;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            h1 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Metodologia da Prática Docente - Questões para Concurso</h1>
+        
+        <button class="toggle-all" onclick="toggleAllAnswers()">Mostrar/Ocultar Todas as Respostas</button>
+        
+        <h2>Concepções Pedagógicas e Teorias Educacionais</h2>
+        
+        <div class="question">
+            <div class="question-number">1. A pedagogia tradicional caracteriza-se principalmente por:</div>
+            <div class="topic">Tópico: Principais correntes pedagógicas</div>
+            <button class="show-answer" onclick="toggleAnswer(1)">Mostrar Resposta</button>
+            <div class="answer" id="answer1">Ênfase na transmissão de conhecimentos, com o professor como detentor do saber e o aluno como receptor passivo. Valoriza a disciplina, a memorização e a hierarquia na relação professor-aluno.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">2. A Escola Nova ou Escolanovista trouxe como principal inovação:</div>
+            <div class="topic">Tópico: Principais correntes pedagógicas</div>
+            <button class="show-answer" onclick="toggleAnswer(2)">Mostrar Resposta</button>
+            <div class="answer" id="answer2">A centralização do processo educativo no aluno, valorizando seus interesses, experiências e atividade intelectual. Defende a aprendizagem pela descoberta e a educação como processo de vida.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">3. A pedagogia tecnicista surgiu no contexto:</div>
+            <div class="topic">Tópico: Principais correntes pedagógicas</div>
+            <button class="show-answer" onclick="toggleAnswer(3)">Mostrar Resposta</button>
+            <div class="answer" id="answer3">Do regime militar no Brasil (décadas de 1960-1970), inspirada na teoria behaviorista e na abordagem sistêmica, com foco na eficiência, controle e formação para o mercado de trabalho.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">4. A pedagogia progressista, segundo Libâneo, caracteriza-se por:</div>
+            <div class="topic">Tópico: Principais correntes pedagógicas</div>
+            <button class="show-answer" onclick="toggleAnswer(4)">Mostrar Resposta</button>
+            <div class="answer" id="answer4">Compreender a educação como instrumento de transformação social, valorizando a conscientização política, a participação democrática e a superação das desigualdades.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">5. A teoria histórico-crítica, desenvolvida por Dermeval Saviani, propõe que:</div>
+            <div class="topic">Tópico: Principais correntes pedagógicas</div>
+            <button class="show-answer" onclick="toggleAnswer(5)">Mostrar Resposta</button>
+            <div class="answer" id="answer5">A escola deve garantir o acesso aos conhecimentos sistematizados historicamente pela humanidade, como forma de emancipação das classes populares e superação da divisão social do trabalho.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">6. A abordagem sociointeracionista, fundamentada em Vygotsky, enfatiza:</div>
+            <div class="topic">Tópico: Principais correntes pedagógicas</div>
+            <button class="show-answer" onclick="toggleAnswer(6)">Mostrar Resposta</button>
+            <div class="answer" id="answer6">A construção do conhecimento através da interação social, onde a linguagem e a mediação são fundamentais para o desenvolvimento das funções psicológicas superiores.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">7. Paulo Freire é reconhecido principalmente por sua contribuição:</div>
+            <div class="topic">Tópico: Pensadores da educação</div>
+            <button class="show-answer" onclick="toggleAnswer(7)">Mostrar Resposta</button>
+            <div class="answer" id="answer7">À educação libertadora, através do método de alfabetização de adultos baseado na dialogicidade, problematização da realidade e conscientização política.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">8. Célestin Freinet desenvolveu técnicas pedagógicas inovadoras como:</div>
+            <div class="topic">Tópico: Pensadores da educação</div>
+            <button class="show-answer" onclick="toggleAnswer(8)">Mostrar Resposta</button>
+            <div class="answer" id="answer8">A imprensa escolar, o texto livre, a correspondência interescolar e os complexos de interesse, valorizando a expressão livre e o trabalho cooperativo.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">9. Maria Montessori contribuiu para a educação com a proposta de:</div>
+            <div class="topic">Tópico: Pensadores da educação</div>
+            <button class="show-answer" onclick="toggleAnswer(9)">Mostrar Resposta</button>
+            <div class="answer" id="answer9">Ambiente preparado, materiais didáticos autoeducativos e ênfase na autonomia, liberdade com responsabilidade e desenvolvimento sensório-motor da criança.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">10. John Dewey, representante do pragmatismo, defendia que:</div>
+            <div class="topic">Tópico: Pensadores da educação</div>
+            <button class="show-answer" onclick="toggleAnswer(10)">Mostrar Resposta</button>
+            <div class="answer" id="answer10">A educação deve estar vinculada à experiência, à resolução de problemas reais e à preparação para a vida democrática, sendo a escola uma comunidade em miniatura.</div>
+        </div>
+        
+        <h2>Desenvolvimento Humano e Processos de Aprendizagem</h2>
+        
+        <div class="question">
+            <div class="question-number">11. Para Jean Piaget, o desenvolvimento cognitivo ocorre através de:</div>
+            <div class="topic">Tópico: Teorias do desenvolvimento</div>
+            <button class="show-answer" onclick="toggleAnswer(11)">Mostrar Resposta</button>
+            <div class="answer" id="answer11">Estágios sequenciais e invariantes (sensório-motor, pré-operatório, operatório-concreto e operatório-formal), mediados pelos processos de assimilação e acomodação.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">12. Vygotsky introduziu o conceito de Zona de Desenvolvimento Proximal (ZDP), que se refere a:</div>
+            <div class="topic">Tópico: Teorias do desenvolvimento</div>
+            <button class="show-answer" onclick="toggleAnswer(12)">Mostrar Resposta</button>
+            <div class="answer" id="answer12">A distância entre o desenvolvimento real (o que a criança consegue fazer sozinha) e o desenvolvimento potencial (o que consegue com ajuda de parceiros mais capazes).</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">13. Henri Wallon destacou em sua teoria a importância:</div>
+            <div class="topic">Tópico: Teorias do desenvolvimento</div>
+            <button class="show-answer" onclick="toggleAnswer(13)">Mostrar Resposta</button>
+            <div class="answer" id="answer13">Da dimensão afetiva e emocional no desenvolvimento, propondo estágios marcados por predominâncias alternadas entre aspectos cognitivos e afetivos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">14. David Ausubel é conhecido por sua teoria da:</div>
+            <div class="topic">Tópico: Teorias do desenvolvimento</div>
+            <button class="show-answer" onclick="toggleAnswer(14)">Mostrar Resposta</button>
+            <div class="answer" id="answer14">Aprendizagem significativa, que ocorre quando novas informações se relacionam com conceitos relevantes pré-existentes na estrutura cognitiva do aprendiz.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">15. A neurociência aplicada à educação demonstra que o cérebro aprende melhor quando:</div>
+            <div class="topic">Tópico: Neurociência aplicada à educação</div>
+            <button class="show-answer" onclick="toggleAnswer(15)">Mostrar Resposta</button>
+            <div class="answer" id="answer15">Há emoção positiva, significado contextual, repetição espaçada, desafios adequados e oportunidades de aplicação prática do conhecimento.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">16. Os estilos de aprendizagem referem-se a:</div>
+            <div class="topic">Tópico: Estilos e ritmos de aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(16)">Mostrar Resposta</button>
+            <div class="answer" id="answer16">Preferências individuais na forma de processar informações, como visual, auditivo, cinestésico, entre outros, que influenciam como cada pessoa aprende melhor.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">17. A individualização do ensino diferencia-se da personalização porque:</div>
+            <div class="topic">Tópico: Individualização e personalização do ensino</div>
+            <button class="show-answer" onclick="toggleAnswer(17)">Mostrar Resposta</button>
+            <div class="answer" id="answer17">A individualização adapta o ritmo de aprendizagem para cada aluno, enquanto a personalização adapta também os métodos, conteúdos e objetivos conforme interesses e necessidades específicas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">18. A plasticidade cerebral é importante para a educação porque:</div>
+            <div class="topic">Tópico: Neurociência aplicada à educação</div>
+            <button class="show-answer" onclick="toggleAnswer(18)">Mostrar Resposta</button>
+            <div class="answer" id="answer18">Demonstra que o cérebro pode se modificar em resposta às experiências de aprendizagem, permitindo que novas conexões neuronais sejam formadas ao longo da vida.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">19. Segundo Vygotsky, os instrumentos psicológicos (como a linguagem) são fundamentais porque:</div>
+            <div class="topic">Tópico: Teorias do desenvolvimento</div>
+            <button class="show-answer" onclick="toggleAnswer(19)">Mostrar Resposta</button>
+            <div class="answer" id="answer19">Medeiam a relação entre o sujeito e o mundo, reorganizando as funções psicológicas e permitindo formas superiores de pensamento.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">20. A teoria das inteligências múltiplas, de Howard Gardner, tem implicações pedagógicas importantes porque:</div>
+            <div class="topic">Tópico: Estilos e ritmos de aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(20)">Mostrar Resposta</button>
+            <div class="answer" id="answer20">Amplia a concepção de inteligência além do aspecto lógico-matemático e linguístico, sugerindo diversificação de estratégias para atender diferentes capacidades.</div>
+        </div>
+        
+        <h2>Planejamento e Organização do Trabalho Pedagógico</h2>
+        
+        <div class="question">
+            <div class="question-number">21. O Projeto Político-Pedagógico (PPP) caracteriza-se por ser:</div>
+            <div class="topic">Tópico: Projeto Político-Pedagógico (PPP)</div>
+            <button class="show-answer" onclick="toggleAnswer(21)">Mostrar Resposta</button>
+            <div class="answer" id="answer21">Um documento construído coletivamente que define a identidade da escola, seus princípios, diretrizes e propostas educativas, orientando todas as ações escolares.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">22. A construção coletiva do PPP é importante porque:</div>
+            <div class="topic">Tópico: Projeto Político-Pedagógico (PPP)</div>
+            <button class="show-answer" onclick="toggleAnswer(22)">Mostrar Resposta</button>
+            <div class="answer" id="answer22">Garante o comprometimento de todos os envolvidos, reflete as necessidades reais da comunidade e promove a gestão democrática da escola.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">23. O planejamento anual deve conter, entre outros elementos:</div>
+            <div class="topic">Tópico: Planejamento educacional</div>
+            <button class="show-answer" onclick="toggleAnswer(23)">Mostrar Resposta</button>
+            <div class="answer" id="answer23">Objetivos gerais, conteúdos programáticos, metodologias, recursos, cronograma e procedimentos de avaliação para o ano letivo.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">24. No planejamento bimestral, é fundamental considerar:</div>
+            <div class="topic">Tópico: Planejamento educacional</div>
+            <button class="show-answer" onclick="toggleAnswer(24)">Mostrar Resposta</button>
+            <div class="answer" id="answer24">A progressão das aprendizagens, o replanejamento a partir dos resultados anteriores e a articulação com projetos específicos do período.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">25. Um plano de aula bem elaborado deve incluir:</div>
+            <div class="topic">Tópico: Elaboração de planos de aula</div>
+            <button class="show-answer" onclick="toggleAnswer(25)">Mostrar Resposta</button>
+            <div class="answer" id="answer25">Objetivos específicos, conteúdos, metodologia, recursos, desenvolvimento das atividades, procedimentos de avaliação e referências bibliográficas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">26. Os objetivos de aprendizagem devem ser formulados de maneira que:</div>
+            <div class="topic">Tópico: Elaboração de planos de aula</div>
+            <button class="show-answer" onclick="toggleAnswer(26)">Mostrar Resposta</button>
+            <div class="answer" id="answer26">Sejam claros, observáveis, mensuráveis e expressem o que o aluno será capaz de fazer após a aprendizagem, utilizando verbos de ação.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">27. A sequência didática refere-se a:</div>
+            <div class="topic">Tópico: Elaboração de planos de aula</div>
+            <button class="show-answer" onclick="toggleAnswer(27)">Mostrar Resposta</button>
+            <div class="answer" id="answer27">Uma série ordenada de atividades inter-relacionadas que visam promover a aprendizagem de determinado conteúdo ou desenvolvimento de habilidades específicas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">28. A progressão curricular deve garantir:</div>
+            <div class="topic">Tópico: Elaboração de planos de aula</div>
+            <button class="show-answer" onclick="toggleAnswer(28)">Mostrar Resposta</button>
+            <div class="answer" id="answer28">A continuidade e o aprofundamento gradativo dos conhecimentos, com complexidade crescente e articulação entre os diferentes componentes curriculares.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">29. A função social do professor na contemporaneidade inclui:</div>
+            <div class="topic">Tópico: Função social e competências profissionais do professor</div>
+            <button class="show-answer" onclick="toggleAnswer(29)">Mostrar Resposta</button>
+            <div class="answer" id="answer29">Mediar a construção de conhecimentos, formar cidadãos críticos, promover a inclusão social e adaptar-se às transformações da sociedade.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">30. Entre as competências profissionais do professor contemporâneo destaca-se:</div>
+            <div class="topic">Tópico: Função social e competências profissionais do professor</div>
+            <button class="show-answer" onclick="toggleAnswer(30)">Mostrar Resposta</button>
+            <div class="answer" id="answer30">Domínio de conteúdos, conhecimento pedagógico, uso de tecnologias, trabalho em equipe, gestão de sala de aula e desenvolvimento profissional contínuo.</div>
+        </div>
+        
+        <h2>Metodologias Ativas e Estratégias de Ensino</h2>
+        
+        <div class="question">
+            <div class="question-number">31. As metodologias ativas caracterizam-se por:</div>
+            <div class="topic">Tópico: Metodologias ativas</div>
+            <button class="show-answer" onclick="toggleAnswer(31)">Mostrar Resposta</button>
+            <div class="answer" id="answer31">Colocar o aluno como protagonista do processo de aprendizagem, através de situações que exigem sua participação ativa, investigação e resolução de problemas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">32. A Aprendizagem Baseada em Projetos (ABP) diferencia-se de projetos tradicionais porque:</div>
+            <div class="topic">Tópico: Metodologias para o desenvolvimento de competências</div>
+            <button class="show-answer" onclick="toggleAnswer(32)">Mostrar Resposta</button>
+            <div class="answer" id="answer32">O projeto é a base da aprendizagem, não um complemento; os conteúdos são aprendidos durante a execução do projeto, que parte de um problema ou questão autêntica.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">33. Na Aprendizagem Baseada em Problemas (PBL), o problema serve como:</div>
+            <div class="topic">Tópico: Metodologias para o desenvolvimento de competências</div>
+            <button class="show-answer" onclick="toggleAnswer(33)">Mostrar Resposta</button>
+            <div class="answer" id="answer33">Ponto de partida para a aquisição de conhecimentos e desenvolvimento de habilidades de resolução de problemas, trabalho em equipe e aprendizagem autodirigida.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">34. A interdisciplinaridade caracteriza-se por:</div>
+            <div class="topic">Tópico: Interdisciplinaridade e transdisciplinaridade</div>
+            <button class="show-answer" onclick="toggleAnswer(34)">Mostrar Resposta</button>
+            <div class="answer" id="answer34">Integração de conhecimentos de diferentes disciplinas para compreender um tema ou resolver problemas complexos, mantendo as especificidades de cada área.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">35. A transdisciplinaridade vai além da interdisciplinaridade porque:</div>
+            <div class="topic">Tópico: Interdisciplinaridade e transdisciplinaridade</div>
+            <button class="show-answer" onclick="toggleAnswer(35)">Mostrar Resposta</button>
+            <div class="answer" id="answer35">Busca a unificação do conhecimento, transcendendo as fronteiras disciplinares e integrando diferentes perspectivas em uma compreensão mais abrangente da realidade.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">36. As aulas expositivas dialogadas são mais eficazes quando:</div>
+            <div class="topic">Tópico: Estratégias diversificadas de ensino</div>
+            <button class="show-answer" onclick="toggleAnswer(36)">Mostrar Resposta</button>
+            <div class="answer" id="answer36">Há interação constante com os alunos, perguntas provocativas, conexões com conhecimentos prévios e oportunidades para os estudantes expressarem suas compreensões.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">37. O trabalho colaborativo em sala de aula promove:</div>
+            <div class="topic">Tópico: Estratégias diversificadas de ensino</div>
+            <button class="show-answer" onclick="toggleAnswer(37)">Mostrar Resposta</button>
+            <div class="answer" id="answer37">Desenvolvimento de habilidades sociais, troca de conhecimentos, responsabilidade compartilhada e aprendizagem mais significativa através da interação entre pares.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">38. A gamificação na educação consiste em:</div>
+            <div class="topic">Tópico: Estratégias diversificadas de ensino</div>
+            <button class="show-answer" onclick="toggleAnswer(38)">Mostrar Resposta</button>
+            <div class="answer" id="answer38">Utilizar elementos dos jogos (como pontos, rankings, desafios e recompensas) em contextos não lúdicos para aumentar o engajamento e a motivação dos estudantes.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">39. Na sala de aula invertida (flipped classroom):</div>
+            <div class="topic">Tópico: Estratégias diversificadas de ensino</div>
+            <button class="show-answer" onclick="toggleAnswer(39)">Mostrar Resposta</button>
+            <div class="answer" id="answer39">Os estudantes estudam os conteúdos previamente em casa (através de vídeos, textos etc.) e o tempo em sala é dedicado a atividades práticas, discussões e resolução de problemas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">40. O ensino híbrido combina:</div>
+            <div class="topic">Tópico: Abordagens pedagógicas inovadoras</div>
+            <button class="show-answer" onclick="toggleAnswer(40)">Mostrar Resposta</button>
+            <div class="answer" id="answer40">Ensino presencial e online, integrando tecnologias digitais para personalizar a aprendizagem e promover maior autonomia dos estudantes.</div>
+        </div>
+        
+        <h2>Avaliação da Aprendizagem</h2>
+        
+        <div class="question">
+            <div class="question-number">41. A avaliação diagnóstica tem como principal função:</div>
+            <div class="topic">Tópico: Concepções e funções da avaliação</div>
+            <button class="show-answer" onclick="toggleAnswer(41)">Mostrar Resposta</button>
+            <div class="answer" id="answer41">Identificar conhecimentos prévios, habilidades e dificuldades dos estudantes antes do início do processo de ensino, para adequar o planejamento às necessidades da turma.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">42. A avaliação formativa diferencia-se da somativa porque:</div>
+            <div class="topic">Tópico: Concepções e funções da avaliação</div>
+            <button class="show-answer" onclick="toggleAnswer(42)">Mostrar Resposta</button>
+            <div class="answer" id="answer42">Ocorre durante o processo de aprendizagem, fornecendo feedback contínuo para melhorar o ensino e a aprendizagem, enquanto a somativa verifica resultados ao final.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">43. Os portfólios como instrumento avaliativo permitem:</div>
+            <div class="topic">Tópico: Instrumentos avaliativos</div>
+            <button class="show-answer" onclick="toggleAnswer(43)">Mostrar Resposta</button>
+            <div class="answer" id="answer43">Acompanhar o processo de aprendizagem ao longo do tempo, documentar produções significativas e refletir sobre o desenvolvimento das competências.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">44. As rubricas de avaliação são úteis porque:</div>
+            <div class="topic">Tópico: Instrumentos avaliativos</div>
+            <button class="show-answer" onclick="toggleAnswer(44)">Mostrar Resposta</button>
+            <div class="answer" id="answer44">Tornam explícitos os critérios de avaliação, descrevem níveis de desempenho e proporcionam transparência e objetividade no processo avaliativo.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">45. A autoavaliação contribui para a aprendizagem porque:</div>
+            <div class="topic">Tópico: Instrumentos avaliativos</div>
+            <button class="show-answer" onclick="toggleAnswer(45)">Mostrar Resposta</button>
+            <div class="answer" id="answer45">Desenvolve a metacognição, a autonomia e a responsabilidade do estudante sobre seu próprio processo de aprendizagem.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">46. A avaliação por pares é valiosa porque:</div>
+            <div class="topic">Tópico: Instrumentos avaliativos</div>
+            <button class="show-answer" onclick="toggleAnswer(46)">Mostrar Resposta</button>
+            <div class="answer" id="answer46">Promove a aprendizagem colaborativa, desenvolve capacidade crítica e oferece diferentes perspectivas sobre o trabalho realizado.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">47. A avaliação de conhecimentos, habilidades e atitudes (CHA) requer:</div>
+            <div class="topic">Tópico: Avaliação de conhecimentos, habilidades e atitudes</div>
+            <button class="show-answer" onclick="toggleAnswer(47)">Mostrar Resposta</button>
+            <div class="answer" id="answer47">Diversificação de instrumentos avaliativos que contemplem tanto os aspectos cognitivos quanto as competências práticas e os valores desenvolvidos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">48. O feedback construtivo deve caracterizar-se por ser:</div>
+            <div class="topic">Tópico: Feedback construtivo</div>
+            <button class="show-answer" onclick="toggleAnswer(48)">Mostrar Resposta</button>
+            <div class="answer" id="answer48">Específico, descritivo, oportuno, focalizado no desempenho (não na pessoa) e acompanhado de sugestões para melhoria.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">49. A autoavaliação docente é importante porque:</div>
+            <div class="topic">Tópico: Autoavaliação docente</div>
+            <button class="show-answer" onclick="toggleAnswer(49)">Mostrar Resposta</button>
+            <div class="answer" id="answer49">Permite reflexão sobre a prática pedagógica, identificação de pontos fortes e aspectos a melhorar, contribuindo para o desenvolvimento profissional contínuo.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">50. A recuperação de estudos deve ser entendida como:</div>
+            <div class="topic">Tópico: Recuperação de estudos</div>
+            <button class="show-answer" onclick="toggleAnswer(50)">Mostrar Resposta</button>
+            <div class="answer" id="answer50">Processo contínuo de identificação e superação de dificuldades de aprendizagem, com estratégias diferenciadas e não apenas como atividade pontual ao final do período.</div>
+        </div>
+        
+        <h2>Educação Inclusiva e Diferenciação Pedagógica</h2>
+        
+        <div class="question">
+            <div class="question-number">51. A educação inclusiva baseia-se no princípio de que:</div>
+            <div class="topic">Tópico: Princípios e práticas da educação inclusiva</div>
+            <button class="show-answer" onclick="toggleAnswer(51)">Mostrar Resposta</button>
+            <div class="answer" id="answer51">Todos os estudantes têm direito à educação de qualidade na escola regular, com igualdade de oportunidades e respeito às diferenças.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">52. O Atendimento Educacional Especializado (AEE) caracteriza-se por ser:</div>
+            <div class="topic">Tópico: Atendimento Educacional Especializado (AEE)</div>
+            <button class="show-answer" onclick="toggleAnswer(52)">Mostrar Resposta</button>
+            <div class="answer" id="answer52">Serviço complementar ou suplementar ofertado em sala de recursos, com atividades específicas para eliminar barreiras à plena participação dos estudantes com deficiência.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">53. As necessidades educacionais específicas referem-se a:</div>
+            <div class="topic">Tópico: Necessidades educacionais específicas</div>
+            <button class="show-answer" onclick="toggleAnswer(53)">Mostrar Resposta</button>
+            <div class="answer" id="answer53">Requerimentos de apoio especializado decorrentes de deficiências, transtornos globais do desenvolvimento, altas habilidades/superdotação ou dificuldades de aprendizagem.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">54. A diferenciação pedagógica consiste em:</div>
+            <div class="topic">Tópico: Estratégias de diferenciação pedagógica</div>
+            <button class="show-answer" onclick="toggleAnswer(54)">Mostrar Resposta</button>
+            <div class="answer" id="answer54">Adaptar conteúdos, processos, produtos e ambientes de aprendizagem para atender à diversidade de necessidades, interesses e habilidades dos estudantes.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">55. O Desenho Universal para Aprendizagem (DUA) propõe:</div>
+            <div class="topic">Tópico: Desenho universal para aprendizagem (DUA)</div>
+            <button class="show-answer" onclick="toggleAnswer(55)">Mostrar Resposta</button>
+            <div class="answer" id="answer55">Flexibilização curricular desde o planejamento, com múltiplos meios de representação, ação/expressão e engajamento, para atender a todos os aprendizes.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">56. Para estudantes com altas habilidades/superdotação, é importante:</div>
+            <div class="topic">Tópico: Necessidades educacionais específicas</div>
+            <button class="show-answer" onclick="toggleAnswer(56)">Mostrar Resposta</button>
+            <div class="answer" id="answer56">Oferecer desafios adicionais, enriquecimento curricular, aprofundamento em áreas de interesse e oportunidades de desenvolvimento de talentos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">57. As dificuldades de aprendizagem diferenciam-se dos transtornos porque:</div>
+            <div class="topic">Tópico: Necessidades educacionais específicas</div>
+            <button class="show-answer" onclick="toggleAnswer(57)">Mostrar Resposta</button>
+            <div class="answer" id="answer57">As dificuldades são geralmente temporárias e relacionadas a fatores contextuais, enquanto os transtornos têm base neurobiológica e caráter permanente.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">58. Na educação inclusiva, as adaptações curriculares podem ser:</div>
+            <div class="topic">Tópico: Princípios e práticas da educação inclusiva</div>
+            <button class="show-answer" onclick="toggleAnswer(58)">Mostrar Resposta</button>
+            <div class="answer" id="answer58">De grande porte (significativas) ou de pequeno porte (não significativas), conforme a necessidade de modificação nos objetivos, conteúdos ou critérios de avaliação.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">59. A acessibilidade na educação inclui:</div>
+            <div class="topic">Tópico: Princípios e práticas da educação inclusiva</div>
+            <button class="show-answer" onclick="toggleAnswer(59)">Mostrar Resposta</button>
+            <div class="answer" id="answer59">Eliminação de barreiras arquitetônicas, comunicacionais, metodológicas, instrumentais, programáticas e atitudinais que impedem a participação plena.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">60. A diferenciação pedagógica no conteúdo refere-se a:</div>
+            <div class="topic">Tópico: Estratégias de diferenciação pedagógica</div>
+            <button class="show-answer" onclick="toggleAnswer(60)">Mostrar Resposta</button>
+            <div class="answer" id="answer60">Adaptar o que será ensinado, podendo incluir diferentes níveis de complexidade, variedade de materiais ou enfoques alternativos sobre o mesmo tema.</div>
+        </div>
+        
+        <h2>Comunicação e Interação no Processo Educativo</h2>
+        
+        <div class="question">
+            <div class="question-number">61. A comunicação assertiva no contexto escolar caracteriza-se por:</div>
+            <div class="topic">Tópico: Comunicação assertiva</div>
+            <button class="show-answer" onclick="toggleAnswer(61)">Mostrar Resposta</button>
+            <div class="answer" id="answer61">Expressar ideias, sentimentos e necessidades de forma clara, direta e respeitosa, considerando os direitos próprios e alheios.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">62. A escuta ativa é importante na relação educativa porque:</div>
+            <div class="topic">Tópico: Escuta ativa</div>
+            <button class="show-answer" onclick="toggleAnswer(62)">Mostrar Resposta</button>
+            <div class="answer" id="answer62">Demonstra respeito pelo interlocutor, permite compreensão mais profunda das necessidades e perspectivas dos estudantes e favorece a construção de vínculos positivos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">63. A mediação de conflitos na escola deve priorizar:</div>
+            <div class="topic">Tópico: Mediação de conflitos</div>
+            <button class="show-answer" onclick="toggleAnswer(63)">Mostrar Resposta</button>
+            <div class="answer" id="answer63">O diálogo, a compreensão mútua, a responsabilização e a busca de soluções construtivas que preservem as relações e promovam o crescimento pessoal.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">64. A cultura de paz na escola desenvolve-se através de:</div>
+            <div class="topic">Tópico: Cultura de paz</div>
+            <button class="show-answer" onclick="toggleAnswer(64)">Mostrar Resposta</button>
+            <div class="answer" id="answer64">Práticas de diálogo, resolução não violenta de conflitos, valorização da diversidade, cooperação e educação em direitos humanos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">65. A relação professor-aluno como elemento central do processo de ensino-aprendizagem significa que:</div>
+            <div class="topic">Tópico: Relação professor-aluno</div>
+            <button class="show-answer" onclick="toggleAnswer(65)">Mostrar Resposta</button>
+            <div class="answer" id="answer65">O vínculo afetivo positivo, a confiança e o respeito mútuo criam condições favoráveis para a aprendizagem e o desenvolvimento integral do estudante.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">66. A comunicação não-verbal na sala de aula inclui elementos como:</div>
+            <div class="topic">Tópico: Comunicação assertiva</div>
+            <button class="show-answer" onclick="toggleAnswer(66)">Mostrar Resposta</button>
+            <div class="answer" id="answer66">Expressão facial, postura corporal, gestos, tom de voz e proximidade física, que transmitem mensagens importantes sobre aceitação, interesse e expectativas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">67. A empatia do professor contribui para a aprendizagem porque:</div>
+            <div class="topic">Tópico: Relação professor-aluno</div>
+            <button class="show-answer" onclick="toggleAnswer(67)">Mostrar Resposta</button>
+            <div class="answer" id="answer67">Permite compreender as dificuldades e perspectivas dos estudantes, criando ambiente de confiança onde estes se sentem seguros para aprender e errar.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">68. Os conflitos em sala de aula podem ser oportunidades de aprendizagem quando:</div>
+            <div class="topic">Tópico: Mediação de conflitos</div>
+            <button class="show-answer" onclick="toggleAnswer(68)">Mostrar Resposta</button>
+            <div class="answer" id="answer68">São abordados pedagogicamente, desenvolvendo nos estudantes habilidades de comunicação, negociação, pensamento crítico e resolução de problemas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">69. A autoridade docente baseada no respeito e no exemplo diferencia-se do autoritarismo porque:</div>
+            <div class="topic">Tópico: Relação professor-aluno</div>
+            <button class="show-answer" onclick="toggleAnswer(69)">Mostrar Resposta</button>
+            <div class="answer" id="answer69">É construída através da competência, coerência e relação de confiança, e não pelo medo ou imposição arbitrária.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">70. A comunicação eficaz com as famílias dos estudantes é importante porque:</div>
+            <div class="topic">Tópico: Comunicação assertiva</div>
+            <button class="show-answer" onclick="toggleAnswer(70)">Mostrar Resposta</button>
+            <div class="answer" id="answer70">Estabelece parceria educativa, promove consistência nas expectativas e abordagens, e favorece o acompanhamento integral do desenvolvimento do estudante.</div>
+        </div>
+        
+        <h2>Questões Adicionais - Tópicos Diversos</h2>
+        
+        <div class="question">
+            <div class="question-number">71. A taxonomia de Bloom revisada classifica os objetivos educacionais em:</div>
+            <div class="topic">Tópico: Planejamento e Organização do Trabalho Pedagógico</div>
+            <button class="show-answer" onclick="toggleAnswer(71)">Mostrar Resposta</button>
+            <div class="answer" id="answer71">Dimensão cognitiva (lembrar, compreender, aplicar, analisar, avaliar, criar), dimensão afetiva e dimensão psicomotora.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">72. A andragogia diferencia-se da pedagogia porque:</div>
+            <div class="topic">Tópico: Desenvolvimento Humano e Processos de Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(72)">Mostrar Resposta</button>
+            <div class="answer" id="answer72">Considera as características específicas do aprendiz adulto, como autonomia, experiência prévia relevante e necessidade de aplicação prática imediata.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">73. O conceito de scaffolding em educação refere-se a:</div>
+            <div class="topic">Tópico: Desenvolvimento Humano e Processos de Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(73)">Mostrar Resposta</button>
+            <div class="answer" id="answer73">Suporte temporário oferecido pelo professor para ajudar o estudante a realizar tarefas além de sua capacidade atual, retirando gradualmente a assistência.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">74. A metacognição é importante para a aprendizagem porque:</div>
+            <div class="topic">Tópico: Desenvolvimento Humano e Processos de Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(74)">Mostrar Resposta</button>
+            <div class="answer" id="answer74">Permite ao aprendiz monitorar e regular seu próprio processo de pensamento, planejando estratégias e avaliando sua eficácia.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">75. A pedagogia de projetos favorece o desenvolvimento de competências porque:</div>
+            <div class="topic">Tópico: Metodologias Ativas e Estratégias de Ensino</div>
+            <button class="show-answer" onclick="toggleAnswer(75)">Mostrar Resposta</button>
+            <div class="answer" id="answer75">Contextualiza a aprendizagem, integra diferentes conhecimentos, desenvolve autonomia e habilidades para resolver problemas complexos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">76. A avaliação formativa contribui para a regulação das aprendizagens porque:</div>
+            <div class="topic">Tópico: Avaliação da Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(76)">Mostrar Resposta</button>
+            <div class="answer" id="answer76">Fornece informações contínuas que permitem ao professor ajustar seu ensino e ao estudante reconhecer seus progressos e dificuldades.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">77. A inclusão escolar exige mudanças na cultura da escola, incluindo:</div>
+            <div class="topic">Tópico: Educação Inclusiva e Diferenciação Pedagógica</div>
+            <button class="show-answer" onclick="toggleAnswer(77)">Mostrar Resposta</button>
+            <div class="answer" id="answer77">Superação de preconceitos, valorização da diversidade, colaboração entre profissionais e famílias, e flexibilização de práticas pedagógicas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">78. A comunicação não-violenta na escola baseia-se em:</div>
+            <div class="topic">Tópico: Comunicação e Interação no Processo Educativo</div>
+            <button class="show-answer" onclick="toggleAnswer(78)">Mostrar Resposta</button>
+            <div class="answer" id="answer78">Observação sem julgamento, identificação de sentimentos e necessidades, e formulação de pedidos claros e viáveis.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">79. A motivação intrínseca para aprender desenvolve-se quando:</div>
+            <div class="topic">Tópico: Desenvolvimento Humano e Processos de Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(79)">Mostrar Resposta</button>
+            <div class="answer" id="answer79">As atividades são significativas, desafiadoras na medida certa, permitem autonomia e despertam curiosidade e interesse genuíno.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">80. A formação continuada de professores é essencial porque:</div>
+            <div class="topic">Tópico: Planejamento e Organização do Trabalho Pedagógico</div>
+            <button class="show-answer" onclick="toggleAnswer(80)">Mostrar Resposta</button>
+            <div class="answer" id="answer80">Permite atualização de conhecimentos, reflexão sobre a prática, desenvolvimento de novas competências e adaptação às mudanças sociais e educacionais.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">81. O construtivismo na educação defende que:</div>
+            <div class="topic">Tópico: Concepções Pedagógicas e Teorias Educacionais</div>
+            <button class="show-answer" onclick="toggleAnswer(81)">Mostrar Resposta</button>
+            <div class="answer" id="answer81">O conhecimento é construído ativamente pelo sujeito através de sua interação com o meio, e não simplesmente transmitido.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">82. A aprendizagem cooperativa diferencia-se do trabalho em grupo tradicional porque:</div>
+            <div class="topic">Tópico: Metodologias Ativas e Estratégias de Ensino</div>
+            <button class="show-answer" onclick="toggleAnswer(82)">Mostrar Resposta</button>
+            <div class="answer" id="answer82">Envolve interdependência positiva, responsabilidade individual, interação promotora e desenvolvimento explícito de habilidades sociais.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">83. A avaliação autêntica caracteriza-se por:</div>
+            <div class="topic">Tópico: Avaliação da Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(83)">Mostrar Resposta</button>
+            <div class="answer" id="answer83">Situações avaliativas que simulam contextos reais de aplicação do conhecimento, avaliando competências complexas e não apenas a reprodução de informações.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">84. A educação socioemocional na escola visa desenvolver:</div>
+            <div class="topic">Tópico: Desenvolvimento Humano e Processos de Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(84)">Mostrar Resposta</button>
+            <div class="answer" id="answer84">Habilidades de autoconhecimento, autocontrole, empatia, relacionamentos interpessoais e tomada de decisão responsável.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">85. A tutoria entre pares beneficia tanto o tutor quanto o tutorado porque:</div>
+            <div class="topic">Tópico: Metodologias Ativas e Estratégias de Ensino</div>
+            <button class="show-answer" onclick="toggleAnswer(85)">Mostrar Resposta</button>
+            <div class="answer" id="answer85">O tutorado recebe explicações em linguagem mais acessível, enquanto o tutor aprofunda sua compreensão ao explicar e reorganizar seu conhecimento.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">86. A reflexão na ação, segundo Donald Schön, refere-se a:</div>
+            <div class="topic">Tópico: Planejamento e Organização do Trabalho Pedagógico</div>
+            <button class="show-answer" onclick="toggleAnswer(86)">Mostrar Resposta</button>
+            <div class="answer" id="answer86">Pensamento crítico que o profissional desenvolve durante a prática, ajustando suas ações em resposta às situações imprevistas que surgem.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">87. A diversificação de estratégias de ensino é necessária porque:</div>
+            <div class="topic">Tópico: Metodologias Ativas e Estratégias de Ensino</div>
+            <button class="show-answer" onclick="toggleAnswer(87)">Mostrar Resposta</button>
+            <div class="answer" id="answer87">Atende a diferentes estilos de aprendizagem, mantém o interesse dos estudantes e permite abordar diversos tipos de conteúdo e objetivos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">88. A avaliação como instrumento de regulação da aprendizagem pressupõe que:</div>
+            <div class="topic">Tópico: Avaliação da Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(88)">Mostrar Resposta</button>
+            <div class="answer" id="answer88">Seus resultados sejam utilizados para replanejar o ensino e oferecer apoio específico às dificuldades identificadas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">89. A inclusão de estudantes com transtorno do espectro autista requer:</div>
+            <div class="topic">Tópico: Educação Inclusiva e Diferenciação Pedagógica</div>
+            <button class="show-answer" onclick="toggleAnswer(89)">Mostrar Resposta</button>
+            <div class="answer" id="answer89">Estruturação de rotinas, clareza nas instruções, estímulo à comunicação e interação social, e respeito às particularidades sensoriais.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">90. A gestão democrática da sala de aula implica:</div>
+            <div class="topic">Tópico: Comunicação e Interação no Processo Educativo</div>
+            <button class="show-answer" onclick="toggleAnswer(90)">Mostrar Resposta</button>
+            <div class="answer" id="answer90">Participação dos estudantes na construção de regras, tomada de decisões coletivas e desenvolvimento da corresponsabilidade pelo ambiente de aprendizagem.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">91. A teoria da carga cognitiva tem implicações para o planejamento de aulas porque:</div>
+            <div class="topic">Tópico: Desenvolvimento Humano e Processos de Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(91)">Mostrar Resposta</button>
+            <div class="answer" id="answer91">Alertar para a necessidade de dosar a quantidade de informações novas, evitar elementos distractores e organizar sequencialmente os conteúdos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">92. A aprendizagem baseada em jogos (game-based learning) diferencia-se da gamificação porque:</div>
+            <div class="topic">Tópico: Metodologias Ativas e Estratégias de Ensino</div>
+            <button class="show-answer" onclick="toggleAnswer(92)">Mostrar Resposta</button>
+            <div class="answer" id="answer92">Utiliza jogos completos com objetivos educacionais específicos, enquanto a gamificação aplica elementos de jogos em atividades não lúdicas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">93. A avaliação por competências requer que:</div>
+            <div class="topic">Tópico: Avaliação da Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(93)">Mostrar Resposta</button>
+            <div class="answer" id="answer93">Sejam observadas a mobilização de conhecimentos, habilidades e atitudes em situações complexas e contextualizadas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">94. A educação para a diversidade deve permear o currículo através de:</div>
+            <div class="topic">Tópico: Educação Inclusiva e Diferenciação Pedagógica</div>
+            <button class="show-answer" onclick="toggleAnswer(94)">Mostrar Resposta</button>
+            <div class="answer" id="answer94">Conteúdos que representem diferentes grupos sociais, discussão de preconceitos e discriminações, e valorização de múltiplas perspectivas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">95. A escuta ativa envolve habilidades como:</div>
+            <div class="topic">Tópico: Comunicação e Interação no Processo Educativo</div>
+            <button class="show-answer" onclick="toggleAnswer(95)">Mostrar Resposta</button>
+            <div class="answer" id="answer95">Atenção total ao interlocutor, parafrasear para confirmar compreensão, evitar interrupções e demonstrar interesse não verbal.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">96. O desenvolvimento profissional docente colaborativo ocorre através de:</div>
+            <div class="topic">Tópico: Planejamento e Organização do Trabalho Pedagógico</div>
+            <button class="show-answer" onclick="toggleAnswer(96)">Mostrar Resposta</button>
+            <div class="answer" id="answer96">Observação entre pares, grupos de estudo, planejamento coletivo e análise conjunta de práticas pedagógicas.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">97. A personalização do ensino no contexto da educação inclusiva significa:</div>
+            <div class="topic">Tópico: Educação Inclusiva e Diferenciação Pedagógica</div>
+            <button class="show-answer" onclick="toggleAnswer(97)">Mostrar Resposta</button>
+            <div class="answer" id="answer97">Adaptar não apenas o ritmo, mas também objetivos, conteúdos e estratégias às necessidades, interesses e potencialidades específicas de cada estudante.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">98. A avaliação formativa deve ser utilizada pelo professor para:</div>
+            <div class="topic">Tópico: Avaliação da Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(98)">Mostrar Resposta</button>
+            <div class="answer" id="answer98">Identificar necessidades de ajustes no ensino, fornecer feedback específico aos estudantes e promover a autorregulação da aprendizagem.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">99. A relação entre afetividade e aprendizagem é importante porque:</div>
+            <div class="topic">Tópico: Desenvolvimento Humano e Processos de Aprendizagem</div>
+            <button class="show-answer" onclick="toggleAnswer(99)">Mostrar Resposta</button>
+            <div class="answer" id="answer99">As emoções influenciam a motivação, a atenção, a memória e a disposição para enfrentar desafios cognitivos.</div>
+        </div>
+        
+        <div class="question">
+            <div class="question-number">100. A prática reflexiva do professor contribui para:</div>
+            <div class="topic">Tópico: Planejamento e Organização do Trabalho Pedagógico</div>
+            <button class="show-answer" onclick="toggleAnswer(100)">Mostrar Resposta</button>
+            <div class="answer" id="answer100">A tomada de decisões fundamentadas, a melhoria contínua da prática pedagógica e o desenvolvimento profissional autônomo e crítico.</div>
+        </div>
+        
+        <footer>
+            <p>Lista de questões para estudo - Metodologia da Prática Docente para Concursos</p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleAnswer(number) {
+            const answer = document.getElementById(`answer${number}`);
+            const button = event.target;
+            
+            if (answer.style.display === 'block') {
+                answer.style.display = 'none';
+                button.textContent = 'Mostrar Resposta';
+            } else {
+                answer.style.display = 'block';
+                button.textContent = 'Ocultar Resposta';
+            }
+        }
+        
+        function toggleAllAnswers() {
+            const answers = document.querySelectorAll('.answer');
+            const buttons = document.querySelectorAll('.show-answer');
+            const toggleButton = document.querySelector('.toggle-all');
+            
+            const allHidden = Array.from(answers).every(answer => answer.style.display === 'none' || answer.style.display === '');
+            
+            if (allHidden) {
+                // Mostrar todas as respostas
+                answers.forEach(answer => {
+                    answer.style.display = 'block';
+                });
+                buttons.forEach(button => {
+                    button.textContent = 'Ocultar Resposta';
+                });
+                toggleButton.textContent = 'Ocultar Todas as Respostas';
+            } else {
+                // Ocultar todas as respostas
+                answers.forEach(answer => {
+                    answer.style.display = 'none';
+                });
+                buttons.forEach(button => {
+                    button.textContent = 'Mostrar Resposta';
+                });
+                toggleButton.textContent = 'Mostrar Todas as Respostas';
+            }
+        }
+    </script>
+</body>
+</html>
